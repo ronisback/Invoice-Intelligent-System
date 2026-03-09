@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+seaborn
+matplotlib
+streamlit
+plotly
+altair==4.2.2
